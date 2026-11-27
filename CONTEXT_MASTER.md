@@ -21,7 +21,7 @@
    - Frontend propio de **3 paneles** en **Next.js (App Router) + Tailwind CSS + shadcn/ui + `assistant-ui` (SSE / AG-UI)**:
      - Izquierda: Explorador del Harness (Marcas, PDFs con vigencia, Campañas, Bandeja, Guardrails & Evals).
      - Centro: Hilo del Agente con traza colapsable de herramientas en vivo + tarjetas de aprobación **Human-in-the-Loop** (`[Aprobar y Enviar]`, `[Editar]`, `[Rechazar]`).
-     - Derecha: Workbench / Preview dinámico (Email HTML, contador SMS 160 chars, WhatsApp, visor PDF con citas, gráficas Marimo/Superset).
+     - Derecha: Workbench / Preview dinámico con **7 Marketing Artifacts nativos** (`BrandedQRArtifact` con logo/UTM/WhatsApp/vCard, `CouponVoucherArtifact` con `CODE128`/QR/PNG ligero, `PDFToSocialCarouselArtifact` PDF→JPG redes, `AudienceCleanerArtifact` Excel/CSV/JSON, `OmnichannelPreviewArtifact` Email/SMS/WA, `EscalationTicketArtifact` y `CampaignAnalyticsArtifact` Marimo/Superset).
    - Un solo motor de base de datos relacional + vectorial: **`PostgreSQL 16 + pgvector`**.
 2. **Topología de 2 VMs en OCI Always Free (4 OCPUs / 24 GB RAM = $0/mes):**
    - **VM 1 (`mc-comm-vm`, 2 OCPUs / 12 GB RAM — Fases 1–4 MVP):** Workspace Next.js, Marketing Harness API (`FastAPI + FastMCP`), `PostgreSQL 16 + pgvector`, `Redis 7`, `Listmonk`, `n8n Self-Hosted`, `Evolution API` (+ `Chatwoot` opcional en Fase 5B para equipos de Community Managers).

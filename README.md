@@ -13,7 +13,7 @@
 - **Frontend Nativo estilo Antigravity (`web/`):** **Next.js (App Router) + Tailwind CSS + shadcn/ui + `assistant-ui` (SSE / AG-UI)** en 3 paneles:
   1. *Explorador Harness* (marcas, biblioteca de PDFs con vigencia, campañas, bandeja, evals).
   2. *Agente + Traza en Vivo* (pasos colapsables de herramientas, citas verificadas a páginas PDF y tarjetas de aprobación **Human-in-the-Loop**).
-  3. *Workbench / Preview en Vivo* (vista previa Email HTML, contador SMS 160 chars, burbujas WhatsApp, visor PDF, gráficas Marimo/Superset y consola de Guardrails).
+  3. *Workbench / Marketing Artifacts Studio* (7 Artifacts interactivos generados por el agente: QRs de marca/WhatsApp/vCard, cupones con código de barras `CODE128`, PDF→JPG para redes, limpiador Excel/CSV/JSON de audiencias, preview Email/SMS/WhatsApp, tickets de escalamiento y gráficas Marimo/Superset).
 - **OCI Always Free — 2 VMs Aisladas (`nestybarranco@gmail.com`, 4 OCPUs / 24 GB RAM = $0/mes):**
   - **VM 1 (`mc-comm-vm`, 2 OCPU / 12 GB RAM — Fases 1–4 MVP):** Workspace UI, Marketing Harness API (`FastAPI + FastMCP`), `PostgreSQL 16 + pgvector`, `Redis 7`, `Listmonk`, `n8n Self-Hosted`, `Evolution API` (+ `Chatwoot` opcional en Fase 5).
   - **VM 2 (`mc-analytics-vm`, 2 OCPU / 12 GB RAM — Fase 5 Analítica & BI):** Instancias propias y limpias de **Apache Superset** (BI de Marketing), **NESCODE Sandbox** (V8 Isolates + Docker Python ML) y **Marimo** (gráficas interactivas verificadas por WebSocket).

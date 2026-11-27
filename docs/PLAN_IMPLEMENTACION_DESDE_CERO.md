@@ -172,6 +172,21 @@ Construido con **Next.js (App Router) + Tailwind CSS + shadcn/ui + `assistant-ui
    - *Analítica & BI* (embebe gráficas de **Marimo** y tableros de **Superset** desde VM 2)
    - *Guardrails & Telemetría* (estado en vivo de cumplimiento).
 
+### 5.3 Fase 3B — Catálogo de Marketing Artifacts (Studio Interactivo en el Workbench)
+Inspirado en flujos operativos reales de marketing y diseñado 100% marca blanca y multi-cliente, el agente podrá generar, editar y entregar **7 tipos de Artifacts interactivos** directamente en el Panel Derecho (sin salir del Harness):
+
+| # | Marketing Artifact | Capacidad Operativa | Uso en Campañas |
+| :- | :--- | :--- | :--- |
+| **1** | **`BrandedQRArtifact`** | Generación de QRs con logo y colores de marca para URLs con UTM, enlaces **WhatsApp Click-to-Chat (`wa.me/52...` con mensaje prellenado)** y tarjetas digitales **vCard** (descarga PNG/SVG). | Impresos, correos HTML, landings y activaciones de campo. |
+| **2** | **`CouponVoucherArtifact`** | Renderizado en `<canvas>` / PNG ligero (incluyendo modo monocromático optimizado) de cupones promocionales, tarjetas de acceso o pases con folio único y código de barras **`CODE128`** o QR por lote. | Promociones trazables enviadas por WhatsApp o Email masivo. |
+| **3** | **`PDFToSocialCarouselArtifact`** | Conversión automática en lote de páginas de PDFs del RAG a imágenes **JPG/PNG** en alta resolución (escala 2x, prefijo y recortes por red social). | Transformar un folleto PDF en carruseles para Instagram, Facebook o WhatsApp Status en segundos. |
+| **4** | **`AudienceCleanerArtifact`** | Convertidor y normalizador interactivo de archivos **CSV / XLS / XLSX / TSV / JSON**: estandariza teléfonos MX (`+52`), valida sintaxis de correos, elimina duplicados y cruza contra `suppression_list`. | Higiene automática de bases antes de importar a Listmonk o disparar SMS/WhatsApp. |
+| **5** | **`OmnichannelPreviewArtifact`** | Vista previa sincronizada de **Email HTML** (desktop/móvil), **SMS** (contador GSM-7 de 160 caracteres y costo estimado) y **burbuja WhatsApp** con adjunto y botón **[Aprobar y Enviar]**. | Revisión *Human-in-the-Loop* sin sorpresas antes del disparo. |
+| **6** | **`AudienceDirectory & EscalationTicketArtifact`** | Directorio buscable de contactos/clientes + tarjeta estructurada de escalamiento cuando el bot detecta una queja, lead prioritario o pregunta fuera de PDF. | Continuidad limpia entre el Bot IA y el equipo comercial/CM. |
+| **7** | **`CampaignAnalyticsArtifact`** | Gráficas interactivas verificadas (Marimo/Plotly) y dashboards embebidos (Superset VM 2) exportables a PDF/Excel/PPTX. | Reportes ejecutivos de atribución, apertura, clics y ROI. |
+
+Cada Artifact tiene un esquema JSON tipado (`artifact_type`, `brand_id`, `payload`, `version`, `download_urls`) persistido en `harness_db` para que el historial de conversación conserve y permita re-abrir cualquier entregable generado.
+
 ---
 
 ## 6. Fase 4 — Gateway Unificado Email / SMS / WhatsApp (Reemplazo de DANAconnect)

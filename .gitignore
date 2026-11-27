@@ -1,0 +1,60 @@
+# ==============================================================================
+# Marketing Connect — .gitignore Blindado (Día 0)
+# ==============================================================================
+
+# 1. Secretos, credenciales y llaves privadas (NUNCA versionar)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*_vm_key
+*_vm_key.pub
+*credentials*.js
+*credentials*.json
+*service-account*.json
+CREDENCIALES.md
+oci_config
+mcp_config.json
+
+# 2. Entornos virtuales, dependencias y compilados
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+node_modules/
+.npm/
+.cache/
+dist/
+build/
+.next/
+
+# 3. Bases de datos locales, PDFs de clientes, respaldos y logs
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.tar.gz
+*.zip
+data/
+uploads/
+backups/
+logs/
+*.log
+qr_*.png
+*.pdf
+*.xlsx
+*.pptx
+
+# 4. Archivos temporales y de editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.idea/
+.vscode/
